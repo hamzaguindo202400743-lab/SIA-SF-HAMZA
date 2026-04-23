@@ -18,9 +18,9 @@ async function updateStats() {
 
 async function renderList() {
     try {
-        const res = await fetch(`${API_URL}/Valorants`);
+        const res = await fetch(`${API_URL}/characters`);
         const data = await res.json();
-        const list = document.getElementById('ValorantList');
+        const list = document.getElementById('characterList');
         
         // 2. Clear the list properly before re-rendering
         list.innerHTML = '';
@@ -52,7 +52,7 @@ document.getElementById('addForm').addEventListener('submit', async (e) => {
     };
 
     // 3. Send data to server
-    const res = await fetch(`${API_URL}/Valorants`, {
+    const res = await fetch(`${API_URL}/characters`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(charData)
@@ -66,7 +66,7 @@ document.getElementById('addForm').addEventListener('submit', async (e) => {
 });
 
 async function deleteChar(id) {
-    const res = await fetch(`${API_URL}/Valorant/${id}`, { method: 'DELETE' });
+    const res = await fetch(`${API_URL}/characters/${id}`, { method: 'DELETE' });
     if (res.ok) {
         showNotif("Agent removed from roster.", "#ff4d4d");
         await loadApp(); // 5. WAIT for the app to reload data

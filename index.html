@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Game Valorant DB</title>
+    <title>Game Characters DB</title>
     <style>
         body { font-family: 'Segoe UI', sans-serif; padding: 20px; background: #121212; color: #eee; }
         .container { max-width: 600px; margin: auto; }
@@ -18,11 +18,11 @@
 </head>
 <body>
     <div class="container">
-        <h1>🎮 Valorant API</h1>
+        <h1>🎮 Character API</h1>
         <div id="statsBox">Loading stats...</div>
         <div id="notif"></div>
         <form id="addForm">
-            <input type="text" id="name" placeholder="Valorant Name" required>
+            <input type="text" id="name" placeholder="Character Name" required>
             <select id="role" required>
                 <option value="">Select Role</option>
                 <option value="Duelist">Duelist</option>
@@ -36,9 +36,9 @@
                 <option value="Medium">Medium</option>
                 <option value="Hard">Hard</option>
             </select>
-            <button type="submit">Add Valorant</button>
+            <button type="submit">Add Character</button>
         </form>
-        <div id="Valorant"></div>
+        <div id="characterList"></div>
     </div>
     <script src="app.js"></script>
 </body>
