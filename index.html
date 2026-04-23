@@ -2,24 +2,27 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Game Characters DB</title>
+    <title>Game Valorant DB</title>
     <style>
         body { font-family: 'Segoe UI', sans-serif; padding: 20px; background: #121212; color: #eee; }
         .container { max-width: 600px; margin: auto; }
-        .card { background: #1e1e1e; padding: 15px; margin-top: 10px; border-radius: 8px; border-left: 4px solid #007bff; }
+        .card { background: #1e1e1e; padding: 15px; margin-top: 10px; border-radius: 8px; border-left: 4px solid #007bff; display: flex; justify-content: space-between; align-items: center; }
         form { background: #1e1e1e; padding: 20px; border-radius: 8px; margin-bottom: 20px; }
         input, select, button { width: 100%; padding: 10px; margin: 5px 0; border-radius: 4px; border: 1px solid #333; box-sizing: border-box; }
         input, select { background: #2a2a2a; color: white; }
         button { background: #007bff; color: white; border: none; cursor: pointer; font-weight: bold; }
         #statsBox { text-align: center; color: #007bff; margin-bottom: 10px; }
+        .del-btn { width: auto; background: #ff4d4d; padding: 5px 10px; font-size: 0.8em; margin-left: 10px; }
+        #notif { text-align: center; padding: 10px; margin-bottom: 10px; border-radius: 4px; display: none; }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>🎮 Character API</h1>
+        <h1>🎮 Valorant API</h1>
         <div id="statsBox">Loading stats...</div>
+        <div id="notif"></div>
         <form id="addForm">
-            <input type="text" id="name" placeholder="Character Name" required>
+            <input type="text" id="name" placeholder="Valorant Name" required>
             <select id="role" required>
                 <option value="">Select Role</option>
                 <option value="Duelist">Duelist</option>
@@ -33,10 +36,10 @@
                 <option value="Medium">Medium</option>
                 <option value="Hard">Hard</option>
             </select>
-            <button type="submit">Add Character</button>
+            <button type="submit">Add Valorant</button>
         </form>
-        <div id="characterList"></div>
+        <div id="Valorant"></div>
     </div>
-    <script src="script.js"></script>
+    <script src="app.js"></script>
 </body>
 </html>
